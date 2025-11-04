@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giuseppe Basile – Counselor, Coach, Magister Salutis</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Cormorant Garamond", serif;
+      color: #f5f5f5;
+      background: radial-gradient(circle at center, #1b1b1b 0%, #0a0a0a 100%);
+      background-attachment: fixed;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px 40px;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+    }
+
+    header img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #c9a86a;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 2.8em;
+      margin: 10px 0;
+      color: #c9a86a;
+      letter-spacing: 1px;
+    }
+
+    h2 {
+      color: #e0c78a;
+      font-weight: 400;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    p {
+      line-height: 1.7;
+      font-size: 1.2em;
+      text-align: center;
+      max-width: 800px;
+      margin: 20px auto;
+      color: #eaeaea;
+    }
+
+    section {
+      padding: 40px 20px;
+    }
+
+    .divider {
+      width: 60px;
+      height: 2px;
+      background-color: #c9a86a;
+      margin: 20px auto;
+      opacity: 0.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(0,0,0,0.7);
+      border-top: 1px solid #333;
+    }
+
+    .social-icons a {
+      color: #c9a86a;
+      margin: 0 10px;
+      text-decoration: none;
+      font-size: 1.5em;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #f0d78a;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 2.2em; }
+      p { font-size: 1em; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <!-- FOTO SEGNAPOSTO -->
+    <img src="https://via.placeholder.com/160" alt="Giuseppe Basile">
+    <h1>Giuseppe Basile</h1>
+    <p>Counselor • Coach • Magister Salutis</p>
+  </header>
+
+  <section id="chi-sono">
+    <h2>Chi sono</h2>
+    <div class="divider"></div>
+    <p>
+      Accompagno le persone in percorsi di consapevolezza e trasformazione, 
+      integrando mente, corpo ed emozioni.  
+      Il mio approccio unisce profondità e presenza, 
+      invitando a un ascolto autentico di sé e alla riconnessione con la propria verità interiore.
+    </p>
+  </section>
+
+  <section id="cosa-faccio">
+    <h2>Cosa faccio</h2>
+    <div class="divider"></div>
+    <p>
+      Attraverso il counseling, il coaching e la visione salutogenetica, 
+      aiuto chi si rivolge a me a ritrovare equilibrio, significato e libertà interiore.  
+      Ogni incontro è uno spazio di ascolto e trasformazione, dove la consapevolezza diventa cura.
+    </p>
+  </section>
+
+  <footer id="contatti">
+    <h2>Contatti</h2>
+    <div class="divider"></div>
+    <p>
+      📧 <a href="mailto:tuamail@example.com" style="color:#c9a86a;">tuamail@example.com</a><br>
+      📞 <a href="tel:+391234567890" style="color:#c9a86a;">+39 123 456 7890</a>
+    </p>
+    <div class="social-icons">
+      <a href="#" title="Instagram">🌙</a>
+      <a href="#" title="LinkedIn">🔗</a>
+      <a href="#" title="Facebook">✨</a>
+    </div>
+    <p style="margin-top:20px; font-size:0.9em; color:#999;">
+      © 2025 Giuseppe Basile — Tutti i diritti riservati
+    </p>
+  </footer>
+</body>
+</html>
